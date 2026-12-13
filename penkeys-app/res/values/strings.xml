@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PenKeys</string>
+
+    <string name="ui_title">PenKeys · Stylus button mapping</string>
+    <string name="ui_subtitle">Map the side buttons of a third-party stylus to system actions</string>
+
+    <string name="status_root">Root: %1$s</string>
+    <string name="status_service">Service: %1$s</string>
+    <string name="status_device">Device: %1$s</string>
+    <string name="service_running">running</string>
+    <string name="service_stopped">stopped</string>
+    <string name="root_checking">checking…</string>
+    <string name="root_ok">granted</string>
+    <string name="root_denied">not granted</string>
+
+    <string name="sec_service">Service</string>
+    <string name="sw_enable">Enable button mapping</string>
+    <string name="btn_restart">Restart service</string>
+
+    <string name="sec_profiles">Presets</string>
+    <string name="profile_hint">Selecting a preset applies it immediately; the two buttons below update at once</string>
+
+    <string name="sec_key1">Button 1</string>
+    <string name="sec_key2">Button 2</string>
+    <string name="lbl_short">Short press</string>
+    <string name="lbl_long">Long press</string>
+    <string name="lbl_double">Double tap</string>
+
+    <string name="sec_advanced">Advanced</string>
+    <string name="lbl_long_ms">Long ms</string>
+    <string name="lbl_double_ms">Double ms</string>
+    <string name="lbl_dev">Device</string>
+    <string name="lbl_custom">Custom</string>
+    <string name="adv_hint">Values are in milliseconds. Changing the device node requires \"Restart service\". \"Custom\" maps to the custom command, e.g. am start -n package/activity.</string>
+
+    <string name="sec_log">Recent triggers</string>
+    <string name="log_empty">(none)</string>
+    <string name="btn_clear">Clear log</string>
+
+    <string name="note">Note: when a button is mapped to \"Keep native behaviour\", the original button event is not blocked and apps still receive it. To use only the mapped action, set the app\'s own stylus button to \"Do nothing\".</string>
+
+    <string name="toast_applied">Applied: %1$s</string>
+    <string name="toast_restarted">Service restarted</string>
+    <string name="toast_number">Please enter a number</string>
+
+    <string name="log_set">Set %1$s = %2$s</string>
+    <string name="log_profile">Preset switched: %1$s</string>
+    <string name="log_fire">Button %1$d %2$s → %3$s</string>
+    <string name="log_read_fail">Read failed: %1$s</string>
+    <string name="log_exec_fail">Exec failed: %1$s</string>
+
+    <string name="kind_short">short press</string>
+    <string name="kind_long">long press</string>
+    <string name="kind_double">double tap</string>
+
+    <string name="notif_title">PenKeys</string>
+    <string name="notif_text">Listening for stylus side buttons</string>
+    <string name="channel_name">Button mapping</string>
+
+    <string name="action_none">Do nothing</string>
+    <string name="action_keep">Keep native behaviour (log only)</string>
+    <string name="action_undo">Undo Ctrl+Z</string>
+    <string name="action_redo">Redo Ctrl+Y</string>
+    <string name="action_copy">Copy Ctrl+C</string>
+    <string name="action_cut">Cut Ctrl+X</string>
+    <string name="action_paste">Paste Ctrl+V</string>
+    <string name="action_selectall">Select all Ctrl+A</string>
+    <string name="action_save">Save Ctrl+S</string>
+    <string name="action_screenshot">Screenshot</string>
+    <string name="action_back">Back</string>
+    <string name="action_home">Home</string>
+    <string name="action_recents">Recent apps</string>
+    <string name="action_notifications">Open notifications</string>
+    <string name="action_page_down">Page down</string>
+    <string name="action_page_up">Page up</string>
+    <string name="action_vol_up">Volume up</string>
+    <string name="action_vol_down">Volume down</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_play_pause">Play / pause</string>
+    <string name="action_next">Next track</string>
+    <string name="action_prev">Previous track</string>
+    <string name="action_wake">Wake screen</string>
+    <string name="action_sleep">Lock screen</string>
+    <string name="action_custom">Custom command (below)</string>
+
+    <string name="profile_notes">Notes</string>
+    <string name="profile_draw">Drawing</string>
+    <string name="profile_read">Reading / lectures</string>
+    <string name="profile_present">Presentation</string>
+    <string name="profile_off">All off</string>
+</resources>

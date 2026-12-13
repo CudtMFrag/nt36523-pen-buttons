@@ -1,0 +1,6 @@
+id=nt36523-pen-buttons
+name=NT36523 Pen Buttons
+version=v1.0.0
+versionCode=100
+author=CudtMFrag
+description=Enable the two stylus side buttons on Xiaomi Pad 5 (nabu) by patching the Novatek NT36523 touch firmware embedded in the boot image. 启用小米平板 5（nabu）手写笔的两个侧键：修补 boot 镜像内嵌的联咏 NT36523 触控固件。Includes the PenKeys remapping app. 含 PenKeys 侧键映射 App。

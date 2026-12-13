@@ -1,0 +1,12 @@
+# 构建产物
+build/
+penkeys-app/build/
+penkeys-app/penkeys.apk
+penkeys-app/*.idsig
+*.zip
+
+# 编辑器 / 本地
+.idea/
+local.properties
+*.iml
+.DS_Store

@@ -1,0 +1,56 @@
+name: build & release
+
+on:
+  push:
+    tags:
+      - 'v*'
+      - 'app-v*'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install SDK platform, build-tools and NDK
+        run: |
+          sdkmanager --install "platforms;android-35" "build-tools;35.0.0" "ndk;27.0.12077973"
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/27.0.12077973" >> "$GITHUB_ENV"
+
+      - name: Build PenKeys app and module zip
+        run: bash build_module.sh --build
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nt36523-pen-buttons
+          path: |
+            nt36523-pen-buttons-*.zip
+            penkeys-app/penkeys.apk
+
+      - name: Release module (tag v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            nt36523-pen-buttons-*.zip
+            penkeys-app/penkeys.apk
+          generate_release_notes: true
+
+      - name: Release PenKeys app only (tag app-v*)
+        if: startsWith(github.ref, 'refs/tags/app-v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            penkeys-app/penkeys.apk
+          generate_release_notes: true

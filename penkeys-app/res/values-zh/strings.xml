@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PenKeys 笔键映射</string>
+
+    <string name="ui_title">PenKeys · 笔键映射</string>
+    <string name="ui_subtitle">把第三方手写笔的侧键映射成系统动作</string>
+
+    <string name="status_root">Root：%1$s</string>
+    <string name="status_service">服务：%1$s</string>
+    <string name="status_device">设备：%1$s</string>
+    <string name="service_running">运行中</string>
+    <string name="service_stopped">未运行</string>
+    <string name="root_checking">检测中…</string>
+    <string name="root_ok">已授权</string>
+    <string name="root_denied">未获得 root</string>
+
+    <string name="sec_service">服务</string>
+    <string name="sw_enable">启用侧键映射</string>
+    <string name="btn_restart">重启服务</string>
+
+    <string name="sec_profiles">预设方案</string>
+    <string name="profile_hint">选中即生效，下方两个按键会立即显示该方案的内容</string>
+
+    <string name="sec_key1">侧键 1</string>
+    <string name="sec_key2">侧键 2</string>
+    <string name="lbl_short">短按</string>
+    <string name="lbl_long">长按</string>
+    <string name="lbl_double">双击</string>
+
+    <string name="sec_advanced">高级设置</string>
+    <string name="lbl_long_ms">长按判定</string>
+    <string name="lbl_double_ms">双击间隔</string>
+    <string name="lbl_dev">设备节点</string>
+    <string name="lbl_custom">自定义</string>
+    <string name="adv_hint">单位：毫秒。修改“设备节点”后需点“重启服务”。“自定义”对应动作“自定义命令”，填任意 root 命令，如 am start -n 包名/活动名。</string>
+
+    <string name="sec_log">最近触发</string>
+    <string name="log_empty">（暂无）</string>
+    <string name="btn_clear">清空记录</string>
+
+    <string name="note">说明：映射为“保留原生功能”时不会拦截按键，原应用仍会收到侧键；如需只用映射动作，请在应用内把笔侧键设为“无操作”。</string>
+
+    <string name="toast_applied">已应用：%1$s</string>
+    <string name="toast_restarted">已重启服务</string>
+    <string name="toast_number">请输入数字</string>
+
+    <string name="log_set">已设置 %1$s = %2$s</string>
+    <string name="log_profile">已切换预设方案：%1$s</string>
+    <string name="log_fire">侧键%1$d %2$s → %3$s</string>
+    <string name="log_read_fail">读取失败：%1$s</string>
+    <string name="log_exec_fail">执行失败：%1$s</string>
+
+    <string name="kind_short">短按</string>
+    <string name="kind_long">长按</string>
+    <string name="kind_double">双击</string>
+
+    <string name="notif_title">PenKeys 笔键映射</string>
+    <string name="notif_text">正在监听手写笔侧键</string>
+    <string name="channel_name">笔键映射</string>
+
+    <string name="action_none">不处理</string>
+    <string name="action_keep">保留原生功能（仅记录）</string>
+    <string name="action_undo">撤销 Ctrl+Z</string>
+    <string name="action_redo">重做 Ctrl+Y</string>
+    <string name="action_copy">复制 Ctrl+C</string>
+    <string name="action_cut">剪切 Ctrl+X</string>
+    <string name="action_paste">粘贴 Ctrl+V</string>
+    <string name="action_selectall">全选 Ctrl+A</string>
+    <string name="action_save">保存 Ctrl+S</string>
+    <string name="action_screenshot">截屏</string>
+    <string name="action_back">返回</string>
+    <string name="action_home">主页</string>
+    <string name="action_recents">最近任务</string>
+    <string name="action_notifications">下拉通知栏</string>
+    <string name="action_page_down">下一页</string>
+    <string name="action_page_up">上一页</string>
+    <string name="action_vol_up">音量 +</string>
+    <string name="action_vol_down">音量 -</string>
+    <string name="action_mute">静音</string>
+    <string name="action_play_pause">播放 / 暂停</string>
+    <string name="action_next">下一曲</string>
+    <string name="action_prev">上一曲</string>
+    <string name="action_wake">唤醒屏幕</string>
+    <string name="action_sleep">锁屏</string>
+    <string name="action_custom">自定义命令（见下方）</string>
+
+    <string name="profile_notes">笔记模式</string>
+    <string name="profile_draw">绘画模式</string>
+    <string name="profile_read">阅读 / 网课模式</string>
+    <string name="profile_present">演示模式</string>
+    <string name="profile_off">全部关闭</string>
+</resources>
