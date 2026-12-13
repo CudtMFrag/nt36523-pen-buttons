@@ -13,6 +13,28 @@ by patching the Novatek **NT36523** touch firmware that is compiled into the boo
 
 ---
 
+## ⚠️ Disclaimer / 免责声明
+
+**Read this before installing. 安装前请务必阅读。**
+
+- This module **writes to your boot partition**. Modifying a boot image always carries risk —
+  including a device that no longer boots or a touch screen that stops working.
+  本模块会**写入 boot 分区**。修改 boot 镜像始终存在风险，可能导致设备无法开机或触控失灵。
+- Only install it on the supported combination (Xiaomi Pad 5 / NT36523 / CSOT panel).
+  On anything else the patcher refuses to write, but you are still responsible for checking.
+  仅在受支持的组合上安装（小米平板 5 / NT36523 / CSOT 面板）；其他设备补丁程序会拒绝写入，但仍需自行确认。
+- **Back up your original boot image first.** Uninstalling the module restores the original bytes.
+  **请先备份原始 boot 镜像**；卸载模块会还原原始字节。
+- **No warranty of any kind.** The authors are not liable for damage, data loss, a bricked device,
+  voided warranty, or anything else. **Use at your own risk.**
+  **不提供任何担保**。作者不对损坏、数据丢失、变砖、保修失效等任何后果负责。**风险自负。**
+- The patch modifies vendor firmware and may stop working — or behave unexpectedly — after an OTA
+  or kernel update. 补丁修改的是厂商固件，OTA 或内核更新后可能失效或行为异常。
+- No support is provided. If something is unclear, please ask your own AI assistant.
+  不提供技术支持；如有疑问，请自行咨询你的 AI 助手。
+
+---
+
 ## How it works / 工作原理
 
 The touch controller already decodes both side buttons internally, but the stock firmware's
